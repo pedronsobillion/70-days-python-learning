@@ -17,6 +17,10 @@ Build strong Python, AI, cloud and English skills through daily study and public
 
 ## Progress
 
-- **Day 1 — Dec 20, 2026:** CS50P Week 0 exercises (`hello.py`, `calculadora.py` and variations) and Claude AI Fluency: Framework & Foundations completed.
+- **Day 1 — Dec 20, 2026:** CS50P Week 0 exercises (`hello.py`, `calculadora.py` and variations).
+
+## Completed courses
+
+- ✅ **Claude AI Fluency: Framework & Foundations** — completed on Dec 20, 2026 (Day 1).
 
 New code and notes will be added as I learn.
